@@ -1,1 +1,2 @@
-git and GitHub are version control systems which can be used to keep a tarck fo your files,directories and projects 
+git and GitHub are version control systems which can be used to keep a track on your files,directories and projects 
+github is the place to store your repositories with multiple commits, track them and use them as per need!
